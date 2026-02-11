@@ -1,0 +1,2 @@
+echo "Hello Jenkins"
+date
